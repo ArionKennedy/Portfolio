@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+
+    <head>
+        <title>Arion's Portfolio</title>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <base href="">
+        <link rel="stylesheet" href="styles/index.css">
+        <link rel="stylesheet" href="styles/standard.css">
+    </head>
+    <body>
+        <div class="sidePanelLinks" id="mySidebar">
+            <div class="sidePanelCloseContainer">
+                <button class="sidePanelButton" onclick="nav_close()">
+                    <ion-icon class="Logo" name="close-outline"></ion-icon>
+                </button>
+            </div>
+            </button>
+            <a href="#" class="sidePanelLink" onclick="switchTo('index')">Home</a>
+            <a href="#" class="sidePanelLink" onclick="switchTo('projects')">Projects</a>
+            <a href="#" class="sidePanelLink" onclick="switchTo('resume')">Resume</a>
+            <a href="#" class="sidePanelLink" onclick="switchTo('aboutMe')">About Me</a>
+        </div>
+
+        <div class="overlay" onclick="nav_close()" id="myOverlay"></div>
+
+        <div class="titleSection">
+
+            <button class="sidePanelButton" onclick="nav_open()" id="sideBarButton">
+                <div class="line lineOne" id="sideBarLineOne"></div>
+                <div class="line lineTwo" id="sideBarLineTwo"></div>
+                <div class="line lineThree" id="sideBarLineThree"></div>
+            </button>
+
+            <div class="socials">
+                <a class = "socialButton" href="https://github.com/ArionKennedy" target="_blank">
+                    <ion-icon class = "Logo" name="logo-github"></ion-icon>
+                </a>
+                <a class = "socialButton" href="https://www.linkedin.com/in/arionkennedy/" target="_blank">
+                    <ion-icon class = "Logo" name="logo-linkedin"></ion-icon>
+                </a>
+            </div>
+        </div>
+        <div class="frontPage">
+            <div class="frontPageText">
+                Welcome to Arion's Portfolio!
+            </div>
+            <div class="hex-row"></div>
+        </div>
+        <div class="parallax">
+            <div class="construction">
+                <div class="constructionText">
+                    Welcome to my website! <br> <br>
+                    Feel free to explore my website to learn more through my projects, resume or about me! <br> <br>
+                    If you would like to reach out to me, my socials are located in the top right corner of the page! <br> <br>
+                </div>
+            </div>
+        </div>
+
+        <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+        <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+        <script src="scripts/index.js"></script>
+        <script src="scripts/standard.js"></script>
+    </body>
+</html>

@@ -1,2 +1,0 @@
-RewriteBase /Portfolio/
-ErrorDocument 404 /Portfolio/404.html
