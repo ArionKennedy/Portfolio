@@ -14,8 +14,8 @@ function nav_close() {
   document.getElementById("sideBarLineThree").classList.remove("wide");
 }
 
-function switchTo(pageName){
-  let urlNew = pageName + '.html';
+function switchTo(pageName) {
+  const urlNew = '/' + pageName + '.html';
   window.location.replace(urlNew);
 }
 
