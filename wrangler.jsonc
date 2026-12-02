@@ -1,6 +1,6 @@
 {
   "$schema": "https://unpkg.com/wrangler/config-schema.json",
-  "name": "portfolio",
+  "name": "portfolio.ariondonar.workers.dev",
   "compatibility_date": "2026-12-02",
   "assets": {
     "directory": "./",
